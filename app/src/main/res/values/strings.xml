@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pinturinha</string>
+
+    <!-- Acessibilidade: Pincéis -->
+    <string name="brush_gouache">Pincel de guache</string>
+    <string name="brush_watercolor">Pincel de aquarela</string>
+    <string name="brush_sand">Pincel de areia colorida</string>
+    <string name="brush_crayon">Giz de cera</string>
+
+    <!-- Acessibilidade: Cores (7 do arco-íris + preto) -->
+    <string name="color_red">Cor vermelha</string>
+    <string name="color_orange">Cor laranja</string>
+    <string name="color_yellow">Cor amarela</string>
+    <string name="color_green">Cor verde</string>
+    <string name="color_blue">Cor azul</string>
+    <string name="color_indigo">Cor anil</string>
+    <string name="color_violet">Cor violeta</string>
+    <string name="color_black">Cor preta</string>
+
+    <!-- Acessibilidade: Controles -->
+    <string name="action_undo">Desfazer último traço</string>
+    <string name="action_clear_hold">Segure para limpar a folha</string>
+    <string name="action_save">Salvar desenho na galeria</string>
+    <string name="action_sound_on">Som ligado. Toque para silenciar</string>
+    <string name="action_sound_off">Som desligado. Toque para ativar</string>
+    <string name="action_haptics_on">Vibração ligada. Toque para desligar</string>
+    <string name="action_haptics_off">Vibração desligada. Toque para ativar</string>
+    <string name="canvas_description">Folha de desenho para pintar com os dedos</string>
+    <string name="status_selected">Selecionado</string>
+    <string name="status_saved">Desenho salvo!</string>
+    <string name="status_hold_to_clear">Segure!</string>
+</resources>
